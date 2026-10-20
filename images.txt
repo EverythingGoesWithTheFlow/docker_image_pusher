@@ -60,4 +60,5 @@
 #--platform=linux/amd64 tomcat:9.0.118-jdk8
 #nginx:1.30.4
 #canal/canal-server:v1.1.7
-canal/canal-server:v1.1.8
+#canal/canal-server:v1.1.8
+python:3.12
