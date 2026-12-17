@@ -63,5 +63,6 @@
 #canal/canal-server:v1.1.8
 #python:3.12
 #--platform=linux/arm64 redis:7.2-alpine
---platform=linux/arm64 nginx:1.30.9
+#--platform=linux/arm64 nginx:1.30.9
+--platform=linux/arm64 moby/buildkit:buildx-stable-1
 
